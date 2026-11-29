@@ -2,7 +2,7 @@
   "ok": true,
   "source": "Cloud MQTT",
   "device": "DELTA Pro",
-  "timestamp": "2026-11-29T03:40:16",
+  "timestamp": "2026-11-29T03:56:20",
   "grid": true,
   "battery": {
     "soc": 78,
@@ -17,16 +17,16 @@
     "chargeLimit": 1300
   },
   "ac": {
-    "inputVoltage": 230.427,
+    "inputVoltage": 230.444,
     "inputFreq": 50.0,
-    "outputVoltage": 229.56
+    "outputVoltage": 229.587
   },
   "temps": {
     "battery": 27,
     "inverter": 32,
     "mppt": 35
   },
-  "last_success": 1795916415.9616,
+  "last_success": 1795917380.0930638,
   "stale_after": 615,
   "stale": false,
   "history": [
@@ -148,13 +148,13 @@
   "telemetry": {
     "window": "24h",
     "sample_count": 97,
-    "from": "2026-11-28T03:53:35",
-    "to": "2026-11-29T03:40:14",
+    "from": "2026-11-28T04:09:23",
+    "to": "2026-11-29T03:56:02",
     "latest": {
       "mode": "idle",
       "grid": true,
       "soc": 78.0,
-      "ac_v": 230.427,
+      "ac_v": 230.401,
       "in_w": 0.0,
       "out_w": 0.0,
       "charge_limit_w": 1300.0
@@ -170,11 +170,11 @@
       },
       "frequency_min": {
         "value": 50.0,
-        "ts": "2026-11-28T03:53:35"
+        "ts": "2026-11-28T04:09:23"
       },
       "frequency_max": {
         "value": 50.0,
-        "ts": "2026-11-28T03:53:35"
+        "ts": "2026-11-28T04:09:23"
       }
     },
     "soc": {
@@ -237,7 +237,7 @@
       "ok": true,
       "source": "Cloud MQTT",
       "device": "DELTA Pro",
-      "timestamp": "2026-11-29T03:40:16",
+      "timestamp": "2026-11-29T03:56:20",
       "grid": true,
       "battery": {
         "soc": 78,
@@ -252,16 +252,16 @@
         "chargeLimit": 1300
       },
       "ac": {
-        "inputVoltage": 230.427,
+        "inputVoltage": 230.444,
         "inputFreq": 50.0,
-        "outputVoltage": 229.56
+        "outputVoltage": 229.587
       },
       "temps": {
         "battery": 27,
         "inverter": 32,
         "mppt": 35
       },
-      "last_success": 1795916415.9616,
+      "last_success": 1795917380.0930638,
       "stale_after": 615,
       "stale": false,
       "history": [
@@ -383,13 +383,13 @@
       "telemetry": {
         "window": "24h",
         "sample_count": 97,
-        "from": "2026-11-28T03:53:35",
-        "to": "2026-11-29T03:40:14",
+        "from": "2026-11-28T04:09:23",
+        "to": "2026-11-29T03:56:02",
         "latest": {
           "mode": "idle",
           "grid": true,
           "soc": 78.0,
-          "ac_v": 230.427,
+          "ac_v": 230.401,
           "in_w": 0.0,
           "out_w": 0.0,
           "charge_limit_w": 1300.0
@@ -405,11 +405,11 @@
           },
           "frequency_min": {
             "value": 50.0,
-            "ts": "2026-11-28T03:53:35"
+            "ts": "2026-11-28T04:09:23"
           },
           "frequency_max": {
             "value": 50.0,
-            "ts": "2026-11-28T03:53:35"
+            "ts": "2026-11-28T04:09:23"
           }
         },
         "soc": {
@@ -469,10 +469,10 @@
       "mode": "idle"
     },
     "marstek": {
-      "ok": true,
+      "ok": false,
       "stale": true,
       "last_success": 1795915479.977869,
-      "last_attempt": 1795915469.75372,
+      "last_attempt": 1795915510.115825,
       "values": {
         "soc": 100.0,
         "battery_power": -22,
@@ -1466,10 +1466,11 @@
       "firmware_expected": "V148",
       "host": "192.168.0.139",
       "unit_id": 1,
-      "failures": 0,
-      "retry_in_seconds": 30,
-      "next_poll": 1795915509.9784598,
-      "age_seconds": 936.2630279064178,
+      "error": "ModbusIOException: Modbus Error: [Input/Output] No response received after 0 retries, continue with next request",
+      "failures": 1,
+      "retry_in_seconds": 60,
+      "next_poll": 1795916476.673876,
+      "age_seconds": 1900.3906638622284,
       "mode": "unknown",
       "remaining_wh_estimate": 5120.0,
       "charge_power": 0,
@@ -1486,7 +1487,7 @@
     "note": "Енергія ≈ SOC × паспортна ємність; баланс потужності + заряд / − розряд."
   },
   "publication": {
-    "generated_at": 1795916416.24094,
+    "generated_at": 1795917380.3685682,
     "interval_seconds": 900
   }
 }
