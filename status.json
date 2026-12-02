@@ -1,34 +1,8 @@
 {
-  "ok": true,
+  "ok": false,
   "source": "Cloud MQTT",
-  "device": "DELTA Pro",
-  "timestamp": "2026-12-02T17:28:00",
-  "grid": true,
-  "battery": {
-    "soc": 73,
-    "min": 10.0,
-    "max": 75.0,
-    "eta": "96:23"
-  },
-  "power": {
-    "in": 0,
-    "out": 0,
-    "acOut": 0,
-    "chargeLimit": 1300
-  },
-  "ac": {
-    "inputVoltage": 235.241,
-    "inputFreq": 50.0,
-    "outputVoltage": 234.36
-  },
-  "temps": {
-    "battery": 28,
-    "inverter": 32,
-    "mppt": 34
-  },
-  "last_success": 1796225280.544273,
-  "stale_after": 615,
-  "stale": false,
+  "timestamp": "2026-12-02T18:12:09",
+  "error": "EcoFlow недоступний (ReadTimeout)",
   "history": [
     {
       "ts": "2026-11-25T19:12:45",
@@ -147,15 +121,15 @@
   ],
   "telemetry": {
     "window": "24h",
-    "sample_count": 97,
-    "from": "2026-12-01T17:28:24",
-    "to": "2026-12-02T17:27:55",
+    "sample_count": 96,
+    "from": "2026-12-01T18:28:41",
+    "to": "2026-12-02T18:12:01",
     "latest": {
-      "mode": "idle",
+      "mode": "charging",
       "grid": true,
       "soc": 73.0,
-      "ac_v": 233.521,
-      "in_w": 0.0,
+      "ac_v": 224.897,
+      "in_w": 1300.0,
       "out_w": 0.0,
       "charge_limit_w": 1300.0
     },
@@ -170,11 +144,11 @@
       },
       "frequency_min": {
         "value": 50.0,
-        "ts": "2026-12-01T17:28:24"
+        "ts": "2026-12-01T18:28:41"
       },
       "frequency_max": {
         "value": 50.0,
-        "ts": "2026-12-01T17:28:24"
+        "ts": "2026-12-01T18:28:41"
       }
     },
     "soc": {
@@ -184,7 +158,7 @@
       },
       "max": {
         "value": 80.0,
-        "ts": "2026-12-01T17:28:24"
+        "ts": "2026-12-01T18:28:41"
       }
     },
     "power": {
@@ -193,64 +167,52 @@
         "ts": "2026-12-01T21:48:54"
       },
       "max_input": {
-        "value": 177.0,
-        "ts": "2026-12-01T21:48:54"
+        "value": 1300.0,
+        "ts": "2026-12-02T18:12:01"
       },
       "max_ac_output": {
         "value": 177.0,
         "ts": "2026-12-01T21:48:54"
       },
       "charge_limit_w": 1300.0,
-      "max_input_pct_of_current_limit": 14,
-      "input_wh_est": 143.7,
-      "load_wh_est": 143.7
+      "max_input_pct_of_current_limit": 100,
+      "input_wh_est": 135.4,
+      "load_wh_est": 135.4
     },
     "modes": {
       "charging_sec": 0,
       "discharging_sec": 0,
-      "idle_sec": 17073,
+      "idle_sec": 16893,
       "charging": "0 сек",
       "discharging": "0 сек",
-      "idle": "4 год 44 хв",
-      "last_charging": null,
+      "idle": "4 год 41 хв",
+      "last_charging": {
+        "ts": "2026-12-02T18:12:01",
+        "grid": true,
+        "ac_v": 224.897,
+        "ac_f": 50.0,
+        "in_w": 1300.0,
+        "out_w": 0.0,
+        "ac_out_w": 0.0,
+        "soc": 73.0,
+        "charge_limit_w": 1300.0,
+        "net_w": 1300.0,
+        "epoch": 1796227921.0,
+        "mode": "charging"
+      },
       "last_discharging": null
     }
   },
-  "remaining_wh_estimate": 2628.0,
-  "net_power": 0.0,
-  "mode": "idle",
+  "stale": true,
+  "remaining_wh_estimate": null,
+  "net_power": null,
+  "mode": "unknown",
   "stations": {
     "ecoflow": {
-      "ok": true,
+      "ok": false,
       "source": "Cloud MQTT",
-      "device": "DELTA Pro",
-      "timestamp": "2026-12-02T17:28:00",
-      "grid": true,
-      "battery": {
-        "soc": 73,
-        "min": 10.0,
-        "max": 75.0,
-        "eta": "96:23"
-      },
-      "power": {
-        "in": 0,
-        "out": 0,
-        "acOut": 0,
-        "chargeLimit": 1300
-      },
-      "ac": {
-        "inputVoltage": 235.241,
-        "inputFreq": 50.0,
-        "outputVoltage": 234.36
-      },
-      "temps": {
-        "battery": 28,
-        "inverter": 32,
-        "mppt": 34
-      },
-      "last_success": 1796225280.544273,
-      "stale_after": 615,
-      "stale": false,
+      "timestamp": "2026-12-02T18:12:09",
+      "error": "EcoFlow недоступний (ReadTimeout)",
       "history": [
         {
           "ts": "2026-11-25T19:12:45",
@@ -369,15 +331,15 @@
       ],
       "telemetry": {
         "window": "24h",
-        "sample_count": 97,
-        "from": "2026-12-01T17:28:24",
-        "to": "2026-12-02T17:27:55",
+        "sample_count": 96,
+        "from": "2026-12-01T18:28:41",
+        "to": "2026-12-02T18:12:01",
         "latest": {
-          "mode": "idle",
+          "mode": "charging",
           "grid": true,
           "soc": 73.0,
-          "ac_v": 233.521,
-          "in_w": 0.0,
+          "ac_v": 224.897,
+          "in_w": 1300.0,
           "out_w": 0.0,
           "charge_limit_w": 1300.0
         },
@@ -392,11 +354,11 @@
           },
           "frequency_min": {
             "value": 50.0,
-            "ts": "2026-12-01T17:28:24"
+            "ts": "2026-12-01T18:28:41"
           },
           "frequency_max": {
             "value": 50.0,
-            "ts": "2026-12-01T17:28:24"
+            "ts": "2026-12-01T18:28:41"
           }
         },
         "soc": {
@@ -406,7 +368,7 @@
           },
           "max": {
             "value": 80.0,
-            "ts": "2026-12-01T17:28:24"
+            "ts": "2026-12-01T18:28:41"
           }
         },
         "power": {
@@ -415,90 +377,104 @@
             "ts": "2026-12-01T21:48:54"
           },
           "max_input": {
-            "value": 177.0,
-            "ts": "2026-12-01T21:48:54"
+            "value": 1300.0,
+            "ts": "2026-12-02T18:12:01"
           },
           "max_ac_output": {
             "value": 177.0,
             "ts": "2026-12-01T21:48:54"
           },
           "charge_limit_w": 1300.0,
-          "max_input_pct_of_current_limit": 14,
-          "input_wh_est": 143.7,
-          "load_wh_est": 143.7
+          "max_input_pct_of_current_limit": 100,
+          "input_wh_est": 135.4,
+          "load_wh_est": 135.4
         },
         "modes": {
           "charging_sec": 0,
           "discharging_sec": 0,
-          "idle_sec": 17073,
+          "idle_sec": 16893,
           "charging": "0 сек",
           "discharging": "0 сек",
-          "idle": "4 год 44 хв",
-          "last_charging": null,
+          "idle": "4 год 41 хв",
+          "last_charging": {
+            "ts": "2026-12-02T18:12:01",
+            "grid": true,
+            "ac_v": 224.897,
+            "ac_f": 50.0,
+            "in_w": 1300.0,
+            "out_w": 0.0,
+            "ac_out_w": 0.0,
+            "soc": 73.0,
+            "charge_limit_w": 1300.0,
+            "net_w": 1300.0,
+            "epoch": 1796227921.0,
+            "mode": "charging"
+          },
           "last_discharging": null
         }
       },
-      "remaining_wh_estimate": 2628.0,
-      "net_power": 0.0,
-      "mode": "idle"
+      "stale": true,
+      "remaining_wh_estimate": null,
+      "net_power": null,
+      "mode": "unknown"
     },
     "marstek": {
-      "ok": true,
+      "ok": false,
       "stale": true,
-      "last_success": 1796224279.501222,
-      "last_attempt": 1796224269.5621,
+      "last_success": 1796225287.59695,
+      "last_attempt": 1796226327.125101,
       "values": {
         "soc": 100.0,
-        "battery_power": -20,
-        "battery_voltage": 54.21,
+        "battery_power": -21,
+        "battery_voltage": 54.08,
         "battery_current": -0.3,
         "nominal_capacity": 5120,
         "cycles": 1,
-        "inverter_voltage": 229.2,
+        "inverter_voltage": 235.8,
         "ac_frequency": 49.9,
         "ac_power": 0,
         "ac_current": 0.0,
-        "backup_voltage": 228.3,
-        "backup_power": 576,
-        "internal_temp": 30.4,
-        "mos1_temp": 29.8,
-        "mos2_temp": 29.8,
-        "cell_max_temp": 25.6,
-        "cell_min_temp": 25.1,
-        "bms1_temp": 32.0,
-        "bms2_temp": 27.8,
-        "cell1_temp": 25.7,
-        "cell_max_voltage": 3.419,
-        "cell_min_voltage": 3.36,
+        "backup_voltage": 235.0,
+        "backup_power": 72,
+        "internal_temp": 30.3,
+        "mos1_temp": 29.7,
+        "mos2_temp": 29.7,
+        "cell_max_temp": 25.5,
+        "cell_min_temp": 25.0,
+        "bms1_temp": 31.8,
+        "bms2_temp": 28.0,
+        "cell1_temp": 25.6,
+        "cell_max_voltage": 3.406,
+        "cell_min_voltage": 3.356,
         "bms_status": 517,
         "bms_code": 2,
         "bms_online": 1,
         "inverter_state": 6,
         "alarms_raw": 0,
         "faults_raw": 0,
-        "grid_voltage": 229.4,
+        "grid_voltage": 236.4,
         "ems_version": 148,
         "vms_version": 117,
         "bms_version": 115,
         "wifi_status": 1,
         "cloud_status": 0,
         "wifi_rssi": -39,
-        "cell_1": 3.38,
-        "cell_2": 3.404,
-        "cell_3": 3.392,
-        "cell_4": 3.385,
-        "cell_5": 3.418,
-        "cell_6": 3.375,
-        "cell_7": 3.361,
-        "cell_8": 3.377,
-        "cell_9": 3.388,
-        "cell_10": 3.4,
-        "cell_11": 3.388,
-        "cell_12": 3.386,
-        "cell_13": 3.369,
-        "cell_14": 3.418,
-        "cell_15": 3.383,
-        "cell_16": 3.393,
+        "cell_1": 3.373,
+        "cell_2": 3.393,
+        "cell_3": 3.384,
+        "cell_4": 3.375,
+        "cell_5": 3.406,
+        "cell_6": 3.368,
+        "cell_7": 3.356,
+        "cell_8": 3.373,
+        "cell_9": 3.38,
+        "cell_10": 3.39,
+        "cell_11": 3.38,
+        "cell_12": 3.379,
+        "cell_13": 3.364,
+        "cell_14": 3.406,
+        "cell_15": 3.375,
+        "cell_16": 3.384,
         "charge_total": 7.12,
         "discharge_total": 0.0,
         "charge_daily": 0.37,
@@ -521,7 +497,7 @@
           "raw": [
             1000
           ],
-          "read_at": 1796224269.582743
+          "read_at": 1796225277.7179918
         },
         "battery_power": {
           "key": "battery_power",
@@ -535,9 +511,9 @@
           "high": 6000,
           "note": "",
           "raw": [
-            65516
+            65515
           ],
-          "read_at": 1796224269.77299
+          "read_at": 1796225277.897813
         },
         "battery_voltage": {
           "key": "battery_voltage",
@@ -551,9 +527,9 @@
           "high": 100,
           "note": "",
           "raw": [
-            5421
+            5408
           ],
-          "read_at": 1796224269.92324
+          "read_at": 1796225278.108234
         },
         "battery_current": {
           "key": "battery_current",
@@ -569,7 +545,7 @@
           "raw": [
             65533
           ],
-          "read_at": 1796224270.1032221
+          "read_at": 1796225278.308579
         },
         "nominal_capacity": {
           "key": "nominal_capacity",
@@ -585,7 +561,7 @@
           "raw": [
             5120
           ],
-          "read_at": 1796224270.303183
+          "read_at": 1796225278.508202
         },
         "cycles": {
           "key": "cycles",
@@ -601,7 +577,7 @@
           "raw": [
             1
           ],
-          "read_at": 1796224270.453247
+          "read_at": 1796225278.7082071
         },
         "inverter_voltage": {
           "key": "inverter_voltage",
@@ -615,9 +591,9 @@
           "high": 300,
           "note": "Не є надійним доказом наявності зовнішньої мережі в UPS.",
           "raw": [
-            2292
+            2358
           ],
-          "read_at": 1796224270.6231759
+          "read_at": 1796225278.85853
         },
         "ac_frequency": {
           "key": "ac_frequency",
@@ -633,7 +609,7 @@
           "raw": [
             499
           ],
-          "read_at": 1796224270.773251
+          "read_at": 1796225279.0081139
         },
         "ac_power": {
           "key": "ac_power",
@@ -649,7 +625,7 @@
           "raw": [
             0
           ],
-          "read_at": 1796224270.923014
+          "read_at": 1796225279.158101
         },
         "ac_current": {
           "key": "ac_current",
@@ -665,7 +641,7 @@
           "raw": [
             0
           ],
-          "read_at": 1796224271.073102
+          "read_at": 1796225279.3087208
         },
         "backup_voltage": {
           "key": "backup_voltage",
@@ -679,9 +655,9 @@
           "high": 300,
           "note": "",
           "raw": [
-            2283
+            2350
           ],
-          "read_at": 1796224271.2732842
+          "read_at": 1796225279.488136
         },
         "backup_power": {
           "key": "backup_power",
@@ -695,9 +671,9 @@
           "high": 6000,
           "note": "E v3: int16, один регістр; не int32 від E v1/v2.",
           "raw": [
-            576
+            72
           ],
-          "read_at": 1796224271.4633012
+          "read_at": 1796225279.638227
         },
         "internal_temp": {
           "key": "internal_temp",
@@ -711,9 +687,9 @@
           "high": 150,
           "note": "",
           "raw": [
-            304
+            303
           ],
-          "read_at": 1796224271.613222
+          "read_at": 1796225279.7881181
         },
         "mos1_temp": {
           "key": "mos1_temp",
@@ -727,9 +703,9 @@
           "high": 150,
           "note": "",
           "raw": [
-            298
+            297
           ],
-          "read_at": 1796224271.803444
+          "read_at": 1796225279.939038
         },
         "mos2_temp": {
           "key": "mos2_temp",
@@ -743,9 +719,9 @@
           "high": 150,
           "note": "",
           "raw": [
-            298
+            297
           ],
-          "read_at": 1796224271.953248
+          "read_at": 1796225280.138092
         },
         "cell_max_temp": {
           "key": "cell_max_temp",
@@ -759,9 +735,9 @@
           "high": 150,
           "note": "",
           "raw": [
-            256
+            255
           ],
-          "read_at": 1796224272.113203
+          "read_at": 1796225280.297899
         },
         "cell_min_temp": {
           "key": "cell_min_temp",
@@ -775,9 +751,9 @@
           "high": 150,
           "note": "",
           "raw": [
-            251
+            250
           ],
-          "read_at": 1796224272.273039
+          "read_at": 1796225280.4981172
         },
         "bms1_temp": {
           "key": "bms1_temp",
@@ -791,9 +767,9 @@
           "high": 150,
           "note": "Адреса з дослідження V148; потребує підтвердження на цій станції.",
           "raw": [
-            320
+            318
           ],
-          "read_at": 1796224272.469462
+          "read_at": 1796225280.698144
         },
         "bms2_temp": {
           "key": "bms2_temp",
@@ -807,9 +783,9 @@
           "high": 150,
           "note": "Адреса з дослідження V148; потребує підтвердження на цій станції.",
           "raw": [
-            278
+            280
           ],
-          "read_at": 1796224272.6451032
+          "read_at": 1796225280.89821
         },
         "cell1_temp": {
           "key": "cell1_temp",
@@ -823,9 +799,9 @@
           "high": 150,
           "note": "",
           "raw": [
-            257
+            256
           ],
-          "read_at": 1796224272.853152
+          "read_at": 1796225281.067724
         },
         "cell_max_voltage": {
           "key": "cell_max_voltage",
@@ -839,9 +815,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3419
+            3406
           ],
-          "read_at": 1796224273.003121
+          "read_at": 1796225281.217797
         },
         "cell_min_voltage": {
           "key": "cell_min_voltage",
@@ -855,9 +831,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3360
+            3356
           ],
-          "read_at": 1796224273.193009
+          "read_at": 1796225281.417774
         },
         "bms_status": {
           "key": "bms_status",
@@ -873,7 +849,7 @@
           "raw": [
             517
           ],
-          "read_at": 1796224273.3435688
+          "read_at": 1796225281.607758
         },
         "bms_code": {
           "key": "bms_code",
@@ -889,7 +865,7 @@
           "raw": [
             2
           ],
-          "read_at": 1796224273.543107
+          "read_at": 1796225281.7578628
         },
         "bms_online": {
           "key": "bms_online",
@@ -905,7 +881,7 @@
           "raw": [
             1
           ],
-          "read_at": 1796224273.702965
+          "read_at": 1796225281.910916
         },
         "inverter_state": {
           "key": "inverter_state",
@@ -921,7 +897,7 @@
           "raw": [
             6
           ],
-          "read_at": 1796224273.915691
+          "read_at": 1796225282.1079412
         },
         "alarms_raw": {
           "key": "alarms_raw",
@@ -938,7 +914,7 @@
             0,
             0
           ],
-          "read_at": 1796224274.054124
+          "read_at": 1796225282.297827
         },
         "faults_raw": {
           "key": "faults_raw",
@@ -955,7 +931,7 @@
             0,
             0
           ],
-          "read_at": 1796224274.242953
+          "read_at": 1796225282.47788
         },
         "grid_voltage": {
           "key": "grid_voltage",
@@ -969,9 +945,9 @@
           "high": 300,
           "note": "Дослідження V148; статус мережі є оцінкою за цією напругою.",
           "raw": [
-            2294
+            2364
           ],
-          "read_at": 1796224274.392982
+          "read_at": 1796225282.6276622
         },
         "ems_version": {
           "key": "ems_version",
@@ -987,7 +963,7 @@
           "raw": [
             148
           ],
-          "read_at": 1796224274.5828748
+          "read_at": 1796225282.778334
         },
         "vms_version": {
           "key": "vms_version",
@@ -1003,7 +979,7 @@
           "raw": [
             117
           ],
-          "read_at": 1796224274.732952
+          "read_at": 1796225282.9481869
         },
         "bms_version": {
           "key": "bms_version",
@@ -1019,7 +995,7 @@
           "raw": [
             115
           ],
-          "read_at": 1796224274.932996
+          "read_at": 1796225283.10784
         },
         "wifi_status": {
           "key": "wifi_status",
@@ -1035,7 +1011,7 @@
           "raw": [
             1
           ],
-          "read_at": 1796224275.142833
+          "read_at": 1796225283.280546
         },
         "cloud_status": {
           "key": "cloud_status",
@@ -1051,7 +1027,7 @@
           "raw": [
             0
           ],
-          "read_at": 1796224275.352778
+          "read_at": 1796225283.4778671
         },
         "wifi_rssi": {
           "key": "wifi_rssi",
@@ -1067,7 +1043,7 @@
           "raw": [
             39
           ],
-          "read_at": 1796224275.5327868
+          "read_at": 1796225283.687797
         },
         "cell_1": {
           "key": "cell_1",
@@ -1081,9 +1057,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3380
+            3373
           ],
-          "read_at": 1796224275.682861
+          "read_at": 1796225283.8382452
         },
         "cell_2": {
           "key": "cell_2",
@@ -1097,9 +1073,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3404
+            3393
           ],
-          "read_at": 1796224275.8928719
+          "read_at": 1796225283.9876878
         },
         "cell_3": {
           "key": "cell_3",
@@ -1113,9 +1089,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3392
+            3384
           ],
-          "read_at": 1796224276.093737
+          "read_at": 1796225284.188179
         },
         "cell_4": {
           "key": "cell_4",
@@ -1129,9 +1105,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3385
+            3375
           ],
-          "read_at": 1796224276.2427928
+          "read_at": 1796225284.337816
         },
         "cell_5": {
           "key": "cell_5",
@@ -1145,9 +1121,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3418
+            3406
           ],
-          "read_at": 1796224276.442733
+          "read_at": 1796225284.497717
         },
         "cell_6": {
           "key": "cell_6",
@@ -1161,9 +1137,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3375
+            3368
           ],
-          "read_at": 1796224276.593438
+          "read_at": 1796225284.6482391
         },
         "cell_7": {
           "key": "cell_7",
@@ -1177,9 +1153,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3361
+            3356
           ],
-          "read_at": 1796224276.782824
+          "read_at": 1796225284.828156
         },
         "cell_8": {
           "key": "cell_8",
@@ -1193,9 +1169,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3377
+            3373
           ],
-          "read_at": 1796224276.942898
+          "read_at": 1796225285.0177028
         },
         "cell_9": {
           "key": "cell_9",
@@ -1209,9 +1185,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3388
+            3380
           ],
-          "read_at": 1796224277.0933828
+          "read_at": 1796225285.168407
         },
         "cell_10": {
           "key": "cell_10",
@@ -1225,9 +1201,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3400
+            3390
           ],
-          "read_at": 1796224277.242796
+          "read_at": 1796225285.368042
         },
         "cell_11": {
           "key": "cell_11",
@@ -1241,9 +1217,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3388
+            3380
           ],
-          "read_at": 1796224277.4333088
+          "read_at": 1796225285.5675
         },
         "cell_12": {
           "key": "cell_12",
@@ -1257,9 +1233,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3386
+            3379
           ],
-          "read_at": 1796224277.632739
+          "read_at": 1796225285.7476218
         },
         "cell_13": {
           "key": "cell_13",
@@ -1273,9 +1249,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3369
+            3364
           ],
-          "read_at": 1796224277.782839
+          "read_at": 1796225285.947646
         },
         "cell_14": {
           "key": "cell_14",
@@ -1289,9 +1265,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3418
+            3406
           ],
-          "read_at": 1796224277.95276
+          "read_at": 1796225286.127614
         },
         "cell_15": {
           "key": "cell_15",
@@ -1305,9 +1281,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3383
+            3375
           ],
-          "read_at": 1796224278.15262
+          "read_at": 1796225286.27784
         },
         "cell_16": {
           "key": "cell_16",
@@ -1321,9 +1297,9 @@
           "high": 5,
           "note": "",
           "raw": [
-            3393
+            3384
           ],
-          "read_at": 1796224278.303267
+          "read_at": 1796225286.427545
         },
         "charge_total": {
           "key": "charge_total",
@@ -1340,7 +1316,7 @@
             0,
             712
           ],
-          "read_at": 1796224278.46264
+          "read_at": 1796225286.577548
         },
         "discharge_total": {
           "key": "discharge_total",
@@ -1357,7 +1333,7 @@
             0,
             0
           ],
-          "read_at": 1796224278.6626172
+          "read_at": 1796225286.777519
         },
         "charge_daily": {
           "key": "charge_daily",
@@ -1374,7 +1350,7 @@
             0,
             37
           ],
-          "read_at": 1796224278.862784
+          "read_at": 1796225286.927666
         },
         "discharge_daily": {
           "key": "discharge_daily",
@@ -1391,7 +1367,7 @@
             0,
             0
           ],
-          "read_at": 1796224279.0126941
+          "read_at": 1796225287.107465
         },
         "charge_monthly": {
           "key": "charge_monthly",
@@ -1408,7 +1384,7 @@
             0,
             90
           ],
-          "read_at": 1796224279.21316
+          "read_at": 1796225287.25758
         },
         "discharge_monthly": {
           "key": "discharge_monthly",
@@ -1425,7 +1401,7 @@
             0,
             0
           ],
-          "read_at": 1796224279.362719
+          "read_at": 1796225287.4075599
         }
       },
       "errors": {},
@@ -1440,15 +1416,16 @@
       "firmware_expected": "V148",
       "host": "192.168.0.139",
       "unit_id": 1,
-      "failures": 0,
-      "retry_in_seconds": 30,
-      "next_poll": 1796224309.501531,
-      "age_seconds": 1001.3106050491333,
+      "error": "ModbusIOException: Modbus Error: [Input/Output] No response received after 0 retries, continue with next request",
+      "failures": 1,
+      "retry_in_seconds": 60,
+      "next_poll": 1796227320.427841,
+      "age_seconds": 2641.53177690506,
       "mode": "unknown",
       "remaining_wh_estimate": 5120.0,
       "charge_power": 0,
-      "discharge_power": 20,
-      "cell_delta_mv": 59.0,
+      "discharge_power": 21,
+      "cell_delta_mv": 50.0,
       "grid_present_estimate": true
     }
   },
@@ -1460,7 +1437,7 @@
     "note": "Енергія ≈ SOC × паспортна ємність; баланс потужності + заряд / − розряд."
   },
   "publication": {
-    "generated_at": 1796225280.811867,
+    "generated_at": 1796227929.1287959,
     "interval_seconds": 900
   }
 }
