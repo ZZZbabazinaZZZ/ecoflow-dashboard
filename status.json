@@ -1,7 +1,7 @@
 {
   "ok": false,
   "source": "Cloud MQTT",
-  "timestamp": "2026-12-08T16:58:20",
+  "timestamp": "2026-12-08T19:19:42",
   "error": "EcoFlow недоступний (ConnectionError)",
   "history": [
     {
@@ -121,8 +121,8 @@
   ],
   "telemetry": {
     "window": "24h",
-    "sample_count": 238,
-    "from": "2026-12-07T17:06:59",
+    "sample_count": 229,
+    "from": "2026-12-07T19:23:36",
     "to": "2026-12-08T16:35:58",
     "latest": {
       "mode": "idle",
@@ -144,11 +144,11 @@
       },
       "frequency_min": {
         "value": 50.0,
-        "ts": "2026-12-07T18:52:50"
+        "ts": "2026-12-07T19:23:36"
       },
       "frequency_max": {
         "value": 50.0,
-        "ts": "2026-12-07T18:52:50"
+        "ts": "2026-12-07T19:23:36"
       }
     },
     "soc": {
@@ -176,16 +176,16 @@
       },
       "charge_limit_w": 1300.0,
       "max_input_pct_of_current_limit": 103,
-      "input_wh_est": 429.6,
-      "load_wh_est": 523.3
+      "input_wh_est": 363.8,
+      "load_wh_est": 510.4
     },
     "modes": {
-      "charging_sec": 720,
-      "discharging_sec": 9935,
-      "idle_sec": 13337,
-      "charging": "12 хв",
-      "discharging": "2 год 45 хв",
-      "idle": "3 год 42 хв",
+      "charging_sec": 540,
+      "discharging_sec": 9215,
+      "idle_sec": 12617,
+      "charging": "9 хв",
+      "discharging": "2 год 33 хв",
+      "idle": "3 год 30 хв",
       "last_charging": {
         "ts": "2026-12-08T12:43:41",
         "grid": true,
@@ -224,7 +224,7 @@
     "ecoflow": {
       "ok": false,
       "source": "Cloud MQTT",
-      "timestamp": "2026-12-08T16:58:20",
+      "timestamp": "2026-12-08T19:19:42",
       "error": "EcoFlow недоступний (ConnectionError)",
       "history": [
         {
@@ -344,8 +344,8 @@
       ],
       "telemetry": {
         "window": "24h",
-        "sample_count": 238,
-        "from": "2026-12-07T17:06:59",
+        "sample_count": 229,
+        "from": "2026-12-07T19:23:36",
         "to": "2026-12-08T16:35:58",
         "latest": {
           "mode": "idle",
@@ -367,11 +367,11 @@
           },
           "frequency_min": {
             "value": 50.0,
-            "ts": "2026-12-07T18:52:50"
+            "ts": "2026-12-07T19:23:36"
           },
           "frequency_max": {
             "value": 50.0,
-            "ts": "2026-12-07T18:52:50"
+            "ts": "2026-12-07T19:23:36"
           }
         },
         "soc": {
@@ -399,16 +399,16 @@
           },
           "charge_limit_w": 1300.0,
           "max_input_pct_of_current_limit": 103,
-          "input_wh_est": 429.6,
-          "load_wh_est": 523.3
+          "input_wh_est": 363.8,
+          "load_wh_est": 510.4
         },
         "modes": {
-          "charging_sec": 720,
-          "discharging_sec": 9935,
-          "idle_sec": 13337,
-          "charging": "12 хв",
-          "discharging": "2 год 45 хв",
-          "idle": "3 год 42 хв",
+          "charging_sec": 540,
+          "discharging_sec": 9215,
+          "idle_sec": 12617,
+          "charging": "9 хв",
+          "discharging": "2 год 33 хв",
+          "idle": "3 год 30 хв",
           "last_charging": {
             "ts": "2026-12-08T12:43:41",
             "grid": true,
@@ -448,7 +448,7 @@
       "ok": false,
       "stale": true,
       "last_success": 1796740568.2966568,
-      "last_attempt": 1796741477.7480488,
+      "last_attempt": 1796749715.237205,
       "values": {
         "soc": 100.0,
         "battery_power": -22,
@@ -1444,10 +1444,10 @@
       "unit_id": 1,
       "error": "ConnectionError: TCP 502 недоступний: перевірте LAN, дозвіл macOS та адресу",
       "failed_register": null,
-      "failures": 1,
-      "retry_in_seconds": 60,
-      "next_poll": 1796741540.765867,
-      "age_seconds": 1332.685872077942,
+      "failures": 5,
+      "retry_in_seconds": 900,
+      "next_poll": 1796750618.247978,
+      "age_seconds": 9814.262970209122,
       "mode": "unknown",
       "remaining_wh_estimate": 5120.0,
       "charge_power": 0,
@@ -1464,7 +1464,7 @@
     "note": "Енергія ≈ SOC × паспортна ємність; баланс потужності + заряд / − розряд."
   },
   "publication": {
-    "generated_at": 1796741900.982697,
+    "generated_at": 1796750382.559679,
     "interval_seconds": 900
   }
 }
