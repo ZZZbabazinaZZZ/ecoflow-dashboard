@@ -1,7 +1,7 @@
 {
   "ok": false,
   "source": "Cloud MQTT",
-  "timestamp": "2026-12-08T19:19:42",
+  "timestamp": "2026-12-08T21:45:10",
   "error": "EcoFlow недоступний (ConnectionError)",
   "history": [
     {
@@ -121,8 +121,8 @@
   ],
   "telemetry": {
     "window": "24h",
-    "sample_count": 229,
-    "from": "2026-12-07T19:23:36",
+    "sample_count": 218,
+    "from": "2026-12-07T21:55:52",
     "to": "2026-12-08T16:35:58",
     "latest": {
       "mode": "idle",
@@ -144,11 +144,11 @@
       },
       "frequency_min": {
         "value": 50.0,
-        "ts": "2026-12-07T19:23:36"
+        "ts": "2026-12-07T21:55:52"
       },
       "frequency_max": {
         "value": 50.0,
-        "ts": "2026-12-07T19:23:36"
+        "ts": "2026-12-07T21:55:52"
       }
     },
     "soc": {
@@ -176,16 +176,16 @@
       },
       "charge_limit_w": 1300.0,
       "max_input_pct_of_current_limit": 103,
-      "input_wh_est": 363.8,
-      "load_wh_est": 510.4
+      "input_wh_est": 325.3,
+      "load_wh_est": 471.9
     },
     "modes": {
       "charging_sec": 540,
       "discharging_sec": 9215,
-      "idle_sec": 12617,
+      "idle_sec": 10637,
       "charging": "9 хв",
       "discharging": "2 год 33 хв",
-      "idle": "3 год 30 хв",
+      "idle": "2 год 57 хв",
       "last_charging": {
         "ts": "2026-12-08T12:43:41",
         "grid": true,
@@ -224,7 +224,7 @@
     "ecoflow": {
       "ok": false,
       "source": "Cloud MQTT",
-      "timestamp": "2026-12-08T19:19:42",
+      "timestamp": "2026-12-08T21:45:10",
       "error": "EcoFlow недоступний (ConnectionError)",
       "history": [
         {
@@ -344,8 +344,8 @@
       ],
       "telemetry": {
         "window": "24h",
-        "sample_count": 229,
-        "from": "2026-12-07T19:23:36",
+        "sample_count": 218,
+        "from": "2026-12-07T21:55:52",
         "to": "2026-12-08T16:35:58",
         "latest": {
           "mode": "idle",
@@ -367,11 +367,11 @@
           },
           "frequency_min": {
             "value": 50.0,
-            "ts": "2026-12-07T19:23:36"
+            "ts": "2026-12-07T21:55:52"
           },
           "frequency_max": {
             "value": 50.0,
-            "ts": "2026-12-07T19:23:36"
+            "ts": "2026-12-07T21:55:52"
           }
         },
         "soc": {
@@ -399,16 +399,16 @@
           },
           "charge_limit_w": 1300.0,
           "max_input_pct_of_current_limit": 103,
-          "input_wh_est": 363.8,
-          "load_wh_est": 510.4
+          "input_wh_est": 325.3,
+          "load_wh_est": 471.9
         },
         "modes": {
           "charging_sec": 540,
           "discharging_sec": 9215,
-          "idle_sec": 12617,
+          "idle_sec": 10637,
           "charging": "9 хв",
           "discharging": "2 год 33 хв",
-          "idle": "3 год 30 хв",
+          "idle": "2 год 57 хв",
           "last_charging": {
             "ts": "2026-12-08T12:43:41",
             "grid": true,
@@ -448,7 +448,7 @@
       "ok": false,
       "stale": true,
       "last_success": 1796740568.2966568,
-      "last_attempt": 1796749715.237205,
+      "last_attempt": 1796758324.173755,
       "values": {
         "soc": 100.0,
         "battery_power": -22,
@@ -1444,10 +1444,10 @@
       "unit_id": 1,
       "error": "ConnectionError: TCP 502 недоступний: перевірте LAN, дозвіл macOS та адресу",
       "failed_register": null,
-      "failures": 5,
+      "failures": 8,
       "retry_in_seconds": 900,
-      "next_poll": 1796750618.247978,
-      "age_seconds": 9814.262970209122,
+      "next_poll": 1796759853.600346,
+      "age_seconds": 18542.301886320114,
       "mode": "unknown",
       "remaining_wh_estimate": 5120.0,
       "charge_power": 0,
@@ -1464,7 +1464,7 @@
     "note": "Енергія ≈ SOC × паспортна ємність; баланс потужності + заряд / − розряд."
   },
   "publication": {
-    "generated_at": 1796750382.559679,
+    "generated_at": 1796759110.598576,
     "interval_seconds": 900
   }
 }
