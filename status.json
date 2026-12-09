@@ -1,8 +1,34 @@
 {
-  "ok": false,
+  "ok": true,
   "source": "Cloud MQTT",
-  "timestamp": "2026-12-09T02:59:21",
-  "error": "EcoFlow недоступний (ReadTimeout)",
+  "device": "DELTA Pro",
+  "timestamp": "2026-12-09T03:15:18",
+  "grid": true,
+  "battery": {
+    "soc": 82,
+    "min": 10.0,
+    "max": 75.0,
+    "eta": "110:09"
+  },
+  "power": {
+    "in": 0,
+    "out": 0,
+    "acOut": 0,
+    "chargeLimit": 1300
+  },
+  "ac": {
+    "inputVoltage": 230.878,
+    "inputFreq": 50.0,
+    "outputVoltage": 230.011
+  },
+  "temps": {
+    "battery": 27,
+    "inverter": 32,
+    "mppt": 35
+  },
+  "last_success": 1796778918.314612,
+  "stale_after": 615,
+  "stale": false,
   "history": [
     {
       "ts": "2026-12-08T12:11:21",
@@ -121,16 +147,16 @@
   ],
   "telemetry": {
     "window": "24h",
-    "sample_count": 418,
-    "from": "2026-12-08T03:01:26",
-    "to": "2026-12-09T02:58:40",
+    "sample_count": 433,
+    "from": "2026-12-08T03:16:50",
+    "to": "2026-12-09T03:14:58",
     "latest": {
       "mode": "idle",
       "grid": true,
       "soc": 82.0,
-      "ac_v": 232.809,
-      "in_w": 40.0,
-      "out_w": 40.0,
+      "ac_v": 232.154,
+      "in_w": 0.0,
+      "out_w": 0.0,
       "charge_limit_w": 1300.0
     },
     "voltage": {
@@ -144,11 +170,11 @@
       },
       "frequency_min": {
         "value": 50.0,
-        "ts": "2026-12-08T03:01:26"
+        "ts": "2026-12-08T03:16:50"
       },
       "frequency_max": {
         "value": 50.0,
-        "ts": "2026-12-08T03:01:26"
+        "ts": "2026-12-08T03:16:50"
       }
     },
     "soc": {
@@ -176,16 +202,16 @@
       },
       "charge_limit_w": 1300.0,
       "max_input_pct_of_current_limit": 103,
-      "input_wh_est": 386.5,
-      "load_wh_est": 533.1
+      "input_wh_est": 392.7,
+      "load_wh_est": 539.3
     },
     "modes": {
       "charging_sec": 540,
       "discharging_sec": 9215,
-      "idle_sec": 20528,
+      "idle_sec": 21326,
       "charging": "9 хв",
       "discharging": "2 год 33 хв",
-      "idle": "5 год 42 хв",
+      "idle": "5 год 55 хв",
       "last_charging": {
         "ts": "2026-12-08T12:43:41",
         "grid": true,
@@ -216,16 +242,41 @@
       }
     }
   },
-  "stale": true,
-  "remaining_wh_estimate": null,
-  "net_power": null,
-  "mode": "unknown",
+  "remaining_wh_estimate": 2952.0,
+  "net_power": 0.0,
+  "mode": "idle",
   "stations": {
     "ecoflow": {
-      "ok": false,
+      "ok": true,
       "source": "Cloud MQTT",
-      "timestamp": "2026-12-09T02:59:21",
-      "error": "EcoFlow недоступний (ReadTimeout)",
+      "device": "DELTA Pro",
+      "timestamp": "2026-12-09T03:15:18",
+      "grid": true,
+      "battery": {
+        "soc": 82,
+        "min": 10.0,
+        "max": 75.0,
+        "eta": "110:09"
+      },
+      "power": {
+        "in": 0,
+        "out": 0,
+        "acOut": 0,
+        "chargeLimit": 1300
+      },
+      "ac": {
+        "inputVoltage": 230.878,
+        "inputFreq": 50.0,
+        "outputVoltage": 230.011
+      },
+      "temps": {
+        "battery": 27,
+        "inverter": 32,
+        "mppt": 35
+      },
+      "last_success": 1796778918.314612,
+      "stale_after": 615,
+      "stale": false,
       "history": [
         {
           "ts": "2026-12-08T12:11:21",
@@ -344,16 +395,16 @@
       ],
       "telemetry": {
         "window": "24h",
-        "sample_count": 418,
-        "from": "2026-12-08T03:01:26",
-        "to": "2026-12-09T02:58:40",
+        "sample_count": 433,
+        "from": "2026-12-08T03:16:50",
+        "to": "2026-12-09T03:14:58",
         "latest": {
           "mode": "idle",
           "grid": true,
           "soc": 82.0,
-          "ac_v": 232.809,
-          "in_w": 40.0,
-          "out_w": 40.0,
+          "ac_v": 232.154,
+          "in_w": 0.0,
+          "out_w": 0.0,
           "charge_limit_w": 1300.0
         },
         "voltage": {
@@ -367,11 +418,11 @@
           },
           "frequency_min": {
             "value": 50.0,
-            "ts": "2026-12-08T03:01:26"
+            "ts": "2026-12-08T03:16:50"
           },
           "frequency_max": {
             "value": 50.0,
-            "ts": "2026-12-08T03:01:26"
+            "ts": "2026-12-08T03:16:50"
           }
         },
         "soc": {
@@ -399,16 +450,16 @@
           },
           "charge_limit_w": 1300.0,
           "max_input_pct_of_current_limit": 103,
-          "input_wh_est": 386.5,
-          "load_wh_est": 533.1
+          "input_wh_est": 392.7,
+          "load_wh_est": 539.3
         },
         "modes": {
           "charging_sec": 540,
           "discharging_sec": 9215,
-          "idle_sec": 20528,
+          "idle_sec": 21326,
           "charging": "9 хв",
           "discharging": "2 год 33 хв",
-          "idle": "5 год 42 хв",
+          "idle": "5 год 55 хв",
           "last_charging": {
             "ts": "2026-12-08T12:43:41",
             "grid": true,
@@ -439,16 +490,15 @@
           }
         }
       },
-      "stale": true,
-      "remaining_wh_estimate": null,
-      "net_power": null,
-      "mode": "unknown"
+      "remaining_wh_estimate": 2952.0,
+      "net_power": 0.0,
+      "mode": "idle"
     },
     "marstek": {
       "ok": false,
       "stale": true,
       "last_success": 1796740568.2966568,
-      "last_attempt": 1796777126.123395,
+      "last_attempt": 1796778029.2697668,
       "values": {
         "soc": 100.0,
         "battery_power": -22,
@@ -1446,8 +1496,8 @@
       "failed_register": null,
       "failures": 10,
       "retry_in_seconds": 900,
-      "next_poll": 1796778029.135402,
-      "age_seconds": 37393.667377233505,
+      "next_poll": 1796778932.281291,
+      "age_seconds": 38350.49219727516,
       "mode": "unknown",
       "remaining_wh_estimate": 5120.0,
       "charge_power": 0,
@@ -1464,7 +1514,7 @@
     "note": "Енергія ≈ SOC × паспортна ємність; баланс потужності + заряд / − розряд."
   },
   "publication": {
-    "generated_at": 1796777961.9640908,
+    "generated_at": 1796778918.7888892,
     "interval_seconds": 900
   }
 }
