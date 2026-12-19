@@ -1,8 +1,8 @@
 {
   "ok": false,
   "source": "Cloud MQTT",
-  "timestamp": "2026-12-19T10:52:38",
-  "error": "EcoFlow недоступний (EcoFlowCloudError)",
+  "timestamp": "2026-12-19T12:31:28",
+  "error": "EcoFlow недоступний (ConnectTimeout)",
   "history": [
     {
       "ts": "2026-12-16T16:37:55",
@@ -122,15 +122,15 @@
   "telemetry": {
     "window": "24h",
     "sample_count": 500,
-    "from": "2026-12-18T10:54:37",
-    "to": "2026-12-19T10:30:45",
+    "from": "2026-12-18T12:44:34",
+    "to": "2026-12-19T12:07:16",
     "latest": {
       "mode": "idle",
       "grid": true,
-      "soc": 78.0,
-      "ac_v": 223.473,
-      "in_w": 43.0,
-      "out_w": 43.0,
+      "soc": 77.0,
+      "ac_v": 220.999,
+      "in_w": 42.0,
+      "out_w": 42.0,
       "charge_limit_w": 1300.0
     },
     "voltage": {
@@ -144,11 +144,11 @@
       },
       "frequency_min": {
         "value": 50.0,
-        "ts": "2026-12-18T10:54:37"
+        "ts": "2026-12-18T12:44:34"
       },
       "frequency_max": {
         "value": 50.0,
-        "ts": "2026-12-18T10:54:37"
+        "ts": "2026-12-18T12:44:34"
       }
     },
     "soc": {
@@ -158,7 +158,7 @@
       },
       "max": {
         "value": 78.0,
-        "ts": "2026-12-18T10:54:37"
+        "ts": "2026-12-18T18:14:24"
       }
     },
     "power": {
@@ -176,8 +176,8 @@
       },
       "charge_limit_w": 1300.0,
       "max_input_pct_of_current_limit": 102,
-      "input_wh_est": 513.6,
-      "load_wh_est": 346.7
+      "input_wh_est": 510.4,
+      "load_wh_est": 343.4
     },
     "modes": {
       "charging_sec": 481,
@@ -211,8 +211,8 @@
     "ecoflow": {
       "ok": false,
       "source": "Cloud MQTT",
-      "timestamp": "2026-12-19T10:52:38",
-      "error": "EcoFlow недоступний (EcoFlowCloudError)",
+      "timestamp": "2026-12-19T12:31:28",
+      "error": "EcoFlow недоступний (ConnectTimeout)",
       "history": [
         {
           "ts": "2026-12-16T16:37:55",
@@ -332,15 +332,15 @@
       "telemetry": {
         "window": "24h",
         "sample_count": 500,
-        "from": "2026-12-18T10:54:37",
-        "to": "2026-12-19T10:30:45",
+        "from": "2026-12-18T12:44:34",
+        "to": "2026-12-19T12:07:16",
         "latest": {
           "mode": "idle",
           "grid": true,
-          "soc": 78.0,
-          "ac_v": 223.473,
-          "in_w": 43.0,
-          "out_w": 43.0,
+          "soc": 77.0,
+          "ac_v": 220.999,
+          "in_w": 42.0,
+          "out_w": 42.0,
           "charge_limit_w": 1300.0
         },
         "voltage": {
@@ -354,11 +354,11 @@
           },
           "frequency_min": {
             "value": 50.0,
-            "ts": "2026-12-18T10:54:37"
+            "ts": "2026-12-18T12:44:34"
           },
           "frequency_max": {
             "value": 50.0,
-            "ts": "2026-12-18T10:54:37"
+            "ts": "2026-12-18T12:44:34"
           }
         },
         "soc": {
@@ -368,7 +368,7 @@
           },
           "max": {
             "value": 78.0,
-            "ts": "2026-12-18T10:54:37"
+            "ts": "2026-12-18T18:14:24"
           }
         },
         "power": {
@@ -386,8 +386,8 @@
           },
           "charge_limit_w": 1300.0,
           "max_input_pct_of_current_limit": 102,
-          "input_wh_est": 513.6,
-          "load_wh_est": 346.7
+          "input_wh_est": 510.4,
+          "load_wh_est": 343.4
         },
         "modes": {
           "charging_sec": 481,
@@ -422,7 +422,7 @@
       "ok": false,
       "stale": true,
       "last_success": 1796740568.2966568,
-      "last_attempt": 1797670349.010297,
+      "last_attempt": 1797674837.988086,
       "values": {
         "soc": 100.0,
         "battery_power": -22,
@@ -1420,8 +1420,8 @@
       "failed_register": null,
       "failures": 10,
       "retry_in_seconds": 900,
-      "next_poll": 1797671252.045141,
-      "age_seconds": 929790.5517733097,
+      "next_poll": 1797676657.011976,
+      "age_seconds": 935720.1402029991,
       "mode": "unknown",
       "remaining_wh_estimate": 5120.0,
       "charge_power": 0,
@@ -1438,7 +1438,7 @@
     "note": "Енергія ≈ SOC × паспортна ємність; баланс потужності + заряд / − розряд."
   },
   "publication": {
-    "generated_at": 1797670358.84847,
+    "generated_at": 1797676288.436898,
     "interval_seconds": 900
   }
 }
