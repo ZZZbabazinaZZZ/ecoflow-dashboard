@@ -2,7 +2,7 @@
   "ok": true,
   "source": "Cloud MQTT",
   "device": "DELTA Pro",
-  "timestamp": "2026-12-28T20:27:09",
+  "timestamp": "2026-12-28T21:13:03",
   "grid": true,
   "battery": {
     "soc": 73,
@@ -17,16 +17,16 @@
     "chargeLimit": 1300
   },
   "ac": {
-    "inputVoltage": 228.226,
+    "inputVoltage": 233.782,
     "inputFreq": 50.0,
-    "outputVoltage": 227.377
+    "outputVoltage": 232.431
   },
   "temps": {
     "battery": 28,
     "inverter": 32,
     "mppt": 35
   },
-  "last_success": 1798482429.267841,
+  "last_success": 1798485179.674064,
   "stale_after": 615,
   "stale": false,
   "history": [
@@ -148,13 +148,13 @@
   "telemetry": {
     "window": "24h",
     "sample_count": 95,
-    "from": "2026-12-27T20:40:23",
-    "to": "2026-12-28T20:26:48",
+    "from": "2026-12-27T21:26:10",
+    "to": "2026-12-28T21:12:46",
     "latest": {
       "mode": "idle",
       "grid": true,
       "soc": 73.0,
-      "ac_v": 227.193,
+      "ac_v": 233.733,
       "in_w": 13.0,
       "out_w": 13.0,
       "charge_limit_w": 1300.0
@@ -170,11 +170,11 @@
       },
       "frequency_min": {
         "value": 50.0,
-        "ts": "2026-12-27T20:40:23"
+        "ts": "2026-12-27T21:26:10"
       },
       "frequency_max": {
         "value": 50.0,
-        "ts": "2026-12-27T20:40:23"
+        "ts": "2026-12-27T21:26:10"
       }
     },
     "soc": {
@@ -184,7 +184,7 @@
       },
       "max": {
         "value": 75.0,
-        "ts": "2026-12-27T20:40:23"
+        "ts": "2026-12-27T21:26:10"
       }
     },
     "power": {
@@ -237,7 +237,7 @@
       "ok": true,
       "source": "Cloud MQTT",
       "device": "DELTA Pro",
-      "timestamp": "2026-12-28T20:27:09",
+      "timestamp": "2026-12-28T21:13:03",
       "grid": true,
       "battery": {
         "soc": 73,
@@ -252,16 +252,16 @@
         "chargeLimit": 1300
       },
       "ac": {
-        "inputVoltage": 228.226,
+        "inputVoltage": 233.782,
         "inputFreq": 50.0,
-        "outputVoltage": 227.377
+        "outputVoltage": 232.431
       },
       "temps": {
         "battery": 28,
         "inverter": 32,
         "mppt": 35
       },
-      "last_success": 1798482429.267841,
+      "last_success": 1798485179.674064,
       "stale_after": 615,
       "stale": false,
       "history": [
@@ -383,13 +383,13 @@
       "telemetry": {
         "window": "24h",
         "sample_count": 95,
-        "from": "2026-12-27T20:40:23",
-        "to": "2026-12-28T20:26:48",
+        "from": "2026-12-27T21:26:10",
+        "to": "2026-12-28T21:12:46",
         "latest": {
           "mode": "idle",
           "grid": true,
           "soc": 73.0,
-          "ac_v": 227.193,
+          "ac_v": 233.733,
           "in_w": 13.0,
           "out_w": 13.0,
           "charge_limit_w": 1300.0
@@ -405,11 +405,11 @@
           },
           "frequency_min": {
             "value": 50.0,
-            "ts": "2026-12-27T20:40:23"
+            "ts": "2026-12-27T21:26:10"
           },
           "frequency_max": {
             "value": 50.0,
-            "ts": "2026-12-27T20:40:23"
+            "ts": "2026-12-27T21:26:10"
           }
         },
         "soc": {
@@ -419,7 +419,7 @@
           },
           "max": {
             "value": 75.0,
-            "ts": "2026-12-27T20:40:23"
+            "ts": "2026-12-27T21:26:10"
           }
         },
         "power": {
@@ -469,10 +469,10 @@
       "mode": "idle"
     },
     "marstek": {
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "last_success": 1798482417.5588422,
-      "last_attempt": 1798482406.696486,
+      "last_attempt": 1798483348.382432,
       "values": {
         "soc": 100.0,
         "battery_power": -23,
@@ -1466,11 +1466,13 @@
       "firmware_expected": "V148",
       "host": "192.168.0.139",
       "unit_id": 1,
-      "failures": 0,
-      "retry_in_seconds": 30,
-      "next_poll": 1798482447.559031,
-      "age_seconds": 12.418652772903442,
-      "mode": "discharging",
+      "error": "ModbusIOException: Modbus Error: [Input/Output] No response received after 0 retries, continue with next request",
+      "failed_register": 36103,
+      "failures": 1,
+      "retry_in_seconds": 60,
+      "next_poll": 1798484317.137239,
+      "age_seconds": 2765.542306661606,
+      "mode": "unknown",
       "remaining_wh_estimate": 5120.0,
       "charge_power": 0,
       "discharge_power": 23,
@@ -1479,14 +1481,14 @@
     }
   },
   "combined": {
-    "remaining_wh_estimate": 7748.0,
-    "net_power_w": -23.0,
+    "remaining_wh_estimate": null,
+    "net_power_w": null,
     "configured_capacity_wh": 8720,
-    "complete": true,
+    "complete": false,
     "note": "Енергія ≈ SOC × паспортна ємність; баланс потужності + заряд / − розряд."
   },
   "publication": {
-    "generated_at": 1798482429.9775512,
+    "generated_at": 1798485183.1011882,
     "interval_seconds": 900
   }
 }
